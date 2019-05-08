@@ -17,7 +17,7 @@ function Welcome(props){
  
 ## Componentes de Clase
 
-``` javascript
+``` jsx
 class Welcome extends React.Component{
     render(){
         return <h1> Hello, {this.props.name} </h1>;
@@ -37,7 +37,7 @@ class Welcome extends React.Component{
 4. Cambiar de carpeta el archivo **App.css** (a `src >> components >> Global >> css` ) y **logo.svg** (`src >> components >> Global >> image`), cambiar a carpeta segun corresponda.
 5. Cambiar **componente funcional** a **componente de clase** (de tipo _React.Component_) en el archivo **Header.js** de la siguiente manera:
 
-``` javascript
+``` jsx
 import React from 'react';
 /**
  * Importaciones de imagenes, hoja de estilos, etc.
@@ -73,7 +73,7 @@ export default Header;
 > En caso NO de existir archivo **Header** dentro de `components`, crear archivo y pegar código.
 
 6. Cambiar rutas en **App.js**, fijate que la ruta sea valida, en esta caso la declaración del import seria así: 
-``` javascript
+``` jsx
 // Agregar debajo del encabezado
 import Header from './Global/Header';
 . . .
