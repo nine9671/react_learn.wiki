@@ -92,6 +92,6 @@ class App extends React.Component{
 
 export default App;
 ```
-### Notas
-* Ten cuidado con las mayusculas.
-* En el archivo **index.js**, tenga las invocaciones validas y necesarias de los imports.
+> ### Notas
+> * Ten cuidado con las mayusculas.
+> * En el archivo **index.js**, tenga las invocaciones validas y necesarias de los imports.
