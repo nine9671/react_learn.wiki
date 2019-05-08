@@ -7,9 +7,9 @@ Conceptualmente, los componentes son como las funciones de JavaScript. Aceptan e
 ## Componentes funcionales
 La forma más sencilla (por general, también la por defecto) de definir un componente es escribir una función de JavaScript
 
-``` javascript
+``` jsx
 function Welcome(props){
-    return <h1> Hello, {props.name} /h1>
+    return <h1> Hello, {props.name} </h1>
 }
 ```
 
