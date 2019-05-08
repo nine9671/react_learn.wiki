@@ -1,3 +1,3 @@
 Agradecimiento especiales a Curso DEV Education
 
-Me ayuda mucho, gracias :smile: 
+Me ha ayuda mucho, gracias :smile: 
